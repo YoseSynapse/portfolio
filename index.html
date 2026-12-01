@@ -3,13 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Jose Gomez · Full-Stack Developer</title>
-<meta name="description" content="Jose Gomez builds websites, software, apps and secure back ends. Flagship portfolio: live projects, a working JavaScript lab, and real Python running in the browser." />
+<title>Jose Gomez · Landing Page &amp; Funnel Builder, Hand-Coded</title>
+<meta name="description" content="Hand-coded landing pages and sales funnels for small businesses and creators. Simple pages from $225, campaign funnels from $600, plus monthly optimization." />
+<link rel="canonical" href="https://yosesynapse.github.io/portfolio/" />
+<meta property="og:title" content="Landing pages and funnels, hand-coded" />
+<meta property="og:description" content="Jose Gomez builds fast, hand-coded landing pages and sales funnels. See live work, press the demos, pick a package." />
+<meta property="og:url" content="https://yosesynapse.github.io/portfolio/" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://yosesynapse.github.io/portfolio/assets/og-portfolio.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Landing pages and funnels, hand-coded" />
+<meta name="twitter:description" content="Jose Gomez builds fast, hand-coded landing pages and sales funnels. See live work, press the demos, pick a package." />
+<meta name="twitter:image" content="https://yosesynapse.github.io/portfolio/assets/og-portfolio.png" />
 <link rel="icon" href="assets/mark.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="styles.css?v=2" />
 <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -17,17 +27,17 @@
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="topnav">
-  <a class="brand" href="index.html#top" aria-label="Jose Gomez, home">
-    <img src="assets/mark.png" alt="Jose Gomez logo mark" class="brand__mark" width="38" height="38" />
+  <a class="brand" href="#top" aria-label="Jose Gomez — home">
+    <img src="assets/mark.png" alt="Jose Gomez logo" class="brand__mark" width="38" height="38" />
     <span class="brand__name">Jose&nbsp;Gomez</span>
   </a>
   <nav class="nav__links" aria-label="Primary">
-    <a href="index.html#work">Work</a>
-    <a href="index.html#lab">The Lab</a>
-    <a href="index.html#backend">Back End</a>
-    <a href="index.html#skills">Skills</a>
-    <a href="index.html#process">Process</a>
-    <a href="index.html#contact" class="nav__cta">Contact</a>
+    <a href="#work">Work</a>
+    <a href="#lab">The Lab</a>
+    <a href="#backend">Back End</a>
+    <a href="#skills">Skills</a>
+    <a href="#process">Process</a>
+    <a href="#contact" class="nav__cta">Contact</a>
   </nav>
   <button class="nav__burger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
     <span></span><span></span><span></span>
@@ -35,14 +45,14 @@
 </header>
 <aside class="drawer" id="drawer" aria-hidden="true">
   <nav aria-label="Mobile">
-    <a href="index.html#work">Work</a>
-    <a href="index.html#lab">The Lab</a>
-    <a href="index.html#backend">Back End</a>
-    <a href="index.html#skills">Skills</a>
-    <a href="index.html#process">Process</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="#work">Work</a>
+    <a href="#lab">The Lab</a>
+    <a href="#backend">Back End</a>
+    <a href="#skills">Skills</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
   </nav>
-  <p class="drawer__note">Full-stack developer</p>
+  <p class="drawer__note">Full stack developer</p>
 </aside>
 <div class="scrim" id="scrim" hidden></div>
 
@@ -51,19 +61,18 @@
   <section class="hero">
     <canvas id="waveCanvas" class="hero__canvas" aria-hidden="true"></canvas>
     <div class="hero__inner">
-      <p class="eyebrow reveal">Full-stack developer · Lake Elsinore, CA</p>
-      <h1 class="hero__title reveal">Jose <span class="grad">Gomez</span></h1>
-      <p class="hero__sub reveal">I build <strong>websites, software, apps</strong>, and the
-        <strong>secure back ends</strong> behind them. This page is the flagship: every module on it
-        actually runs, including real Python, live in your browser.</p>
+      <p class="eyebrow reveal">Full stack developer · Lake Elsinore, CA</p>
+      <h1 class="hero__title reveal">Jose Gomez: landing pages and funnels, hand-coded.</h1>
+      <p class="hero__sub reveal">Fast, clean pages that tell one offer clearly and point to one
+        next step. Written by hand in HTML, CSS and JavaScript. No page builders, no templates.</p>
       <div class="hero__ctas reveal">
-        <a class="btn btn--primary" href="index.html#work">See the live work</a>
-        <a class="btn btn--ghost" href="index.html#lab">Enter the Lab</a>
+        <a class="btn btn--primary" href="#services">See what I build</a>
+        <a class="btn btn--ghost" href="#work">See the live work</a>
       </div>
       <dl class="stats reveal">
-        <div class="stat"><dt>Live websites</dt><dd><span class="count" data-count="6">0</span></dd></div>
-        <div class="stat"><dt>Public repos</dt><dd><span class="count" data-count="7">0</span></dd></div>
-        <div class="stat"><dt>Core languages</dt><dd><span class="count" data-count="5">0</span></dd></div>
+        <div class="stat"><dt>Live websites</dt><dd><span class="count" data-count="6">6</span></dd></div>
+        <div class="stat"><dt>Public repos</dt><dd><span class="count" data-count="7">7</span></dd></div>
+        <div class="stat"><dt>Core languages</dt><dd><span class="count" data-count="5">5</span></dd></div>
         <div class="stat"><dt>Frameworks on this page</dt><dd><span class="count" data-count="0">0</span></dd></div>
       </dl>
       <p class="hero__fine reveal">Hand written HTML5 · CSS · JavaScript · Python, no page builders, no templates.</p>
@@ -74,13 +83,48 @@
   <section class="strip" aria-label="Live proof">
     <div class="strip__row">
       <span class="strip__label">Live right now</span>
-      <a href="https://yosesynapse.github.io/faceless-wicks/" target="_blank" rel="noopener">Faceless Wicks · landing page</a>
-      <a href="https://yosesynapse.github.io/fes-bookstore/" target="_blank" rel="noopener">FES Bookstore · front-end demo</a>
-      <a href="https://yosesynapse.github.io/odds-board/" target="_blank" rel="noopener">Odds Board · live sports education board</a>
-      <a href="https://yosesynapse.github.io/heisthq365/" target="_blank" rel="noopener">Heist HQ 365 · interactive case board</a>
-      <a href="https://yosesynapse.github.io/huntersvault/" target="_blank" rel="noopener">HuntersVault · interactive field codex</a>
-      <a href="https://yosesynapse.github.io/vrwm-legal/" target="_blank" rel="noopener">Legal, privacy &amp; terms</a>
+      <a href="https://yosesynapse.github.io/fes-bookstore/" target="_blank" rel="noopener">FES Bookstore — front-end demo</a>
       <a href="https://github.com/yosesynapse" target="_blank" rel="noopener">github.com/yosesynapse</a>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="section__head reveal">
+      <p class="eyebrow">Services</p>
+      <h2>What I build</h2>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__body">
+          <h3>Landing pages · from $225</h3>
+          <p>One page, one offer, one clear next step. Built mobile-first and fast to load.</p>
+          <div class="card__links">
+            <a href="http://www.fiverr.com/s/VrDbbRd" target="_blank" rel="noopener">Order a landing page on Fiverr</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__body">
+          <h3>Campaign pages and funnels · from $600</h3>
+          <p>Opt-in, sales and thank-you pages that work as one path, wired so you can see which step loses people.</p>
+          <div class="card__links">
+            <a href="http://www.fiverr.com/s/qb5Reky" target="_blank" rel="noopener">Order a campaign page or funnel on Fiverr</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__body">
+          <h3>Funnel optimization · monthly</h3>
+          <p>A monthly pass on a live page: what’s slowing it, where people drop, and one tested change at a time.</p>
+          <div class="card__links">
+            <a href="http://www.fiverr.com/s/qb5Reky" target="_blank" rel="noopener">Order funnel optimization on Fiverr</a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -96,25 +140,7 @@
     <div class="cards">
       <article class="card reveal">
         <figure class="card__media">
-          <img src="assets/shot-fw.png" alt="Screenshot of the live Faceless Wicks landing page" loading="lazy" />
-          <span class="badge badge--live">Live</span>
-        </figure>
-        <div class="card__body">
-          <h3>Faceless Wicks · Landing Page</h3>
-          <p>Animated brand page for a chart reading education channel: living candle banner
-            (smile ↔ frown), real brand assets, merch section, full education only disclaimer.</p>
-          <ul class="chips"><li>HTML5</li><li>CSS animation</li><li>JavaScript</li></ul>
-          <div class="card__links">
-            <a href="https://yosesynapse.github.io/faceless-wicks/" target="_blank" rel="noopener">Live site</a>
-            <a href="https://github.com/YoseSynapse/faceless-wicks" target="_blank" rel="noopener">Repo</a>
-            <button class="linklike" data-modal="modal-fw">Details</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <figure class="card__media">
-          <img src="assets/shot-bookstore.png" alt="Screenshot of the live FES Bookstore demo" loading="lazy" />
+          <img src="assets/shot-bookstore.png" alt="FES Bookstore storefront demo on desktop: hero, featured books grid" width="1280" height="2350" loading="lazy" />
           <span class="badge badge--live">Live</span>
         </figure>
         <div class="card__body">
@@ -130,60 +156,6 @@
         </div>
       </article>
 
-          <article class="card reveal">
-        <figure class="card__media">
-          <img src="assets/shot-odds.png" alt="Screenshot of the live Odds Board site" loading="lazy" />
-          <span class="badge badge--live">Live</span>
-        </figure>
-        <div class="card__body">
-          <h3>Odds Board — Live Sports Education Board</h3>
-          <p>Cinematic all-sports board with a live scores board, an odds converter, the Talent Floor
-            prospect pipeline, a Highlights vote wall, and a merch section. The Desk and the Pillars
-            teach how odds and numbers work.</p>
-          <ul class="chips"><li>HTML5</li><li>CSS animation</li><li>JavaScript</li><li>Live data</li></ul>
-          <div class="card__links">
-            <a href="https://yosesynapse.github.io/odds-board/" target="_blank" rel="noopener">Live site</a>
-            <a href="https://github.com/YoseSynapse/odds-board" target="_blank" rel="noopener">Repo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <figure class="card__media">
-          <img src="assets/shot-heist.png" alt="Screenshot of the live Heist HQ 365 site" loading="lazy" />
-          <span class="badge badge--live">Live</span>
-        </figure>
-        <div class="card__body">
-          <h3>Heist HQ 365 — Interactive Case Board</h3>
-          <p>Interactive case board for a gaming coverage channel: evidence board, Case Files guides,
-            an official launch-dates strip, a launch checklist, a redemption guide, and a Highlights
-            vote wall.</p>
-          <ul class="chips"><li>HTML5</li><li>CSS animation</li><li>JavaScript</li></ul>
-          <div class="card__links">
-            <a href="https://yosesynapse.github.io/heisthq365/" target="_blank" rel="noopener">Live site</a>
-            <a href="https://github.com/YoseSynapse/heisthq365" target="_blank" rel="noopener">Repo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <figure class="card__media">
-          <img src="assets/shot-hunters.png" alt="Screenshot of the live HuntersVault site" loading="lazy" />
-          <span class="badge badge--live">Live</span>
-        </figure>
-        <div class="card__body">
-          <h3>HuntersVault — Interactive Field Codex</h3>
-          <p>Interactive field codex for a hunting game channel: weapon rack, a Find Your Weapon quiz,
-            Field Notes guides, an apex challenge tracker with an on-device checklist, and a Highlights
-            vote wall.</p>
-          <ul class="chips"><li>HTML5</li><li>CSS animation</li><li>JavaScript</li></ul>
-          <div class="card__links">
-            <a href="https://yosesynapse.github.io/huntersvault/" target="_blank" rel="noopener">Live site</a>
-            <a href="https://github.com/YoseSynapse/huntersvault" target="_blank" rel="noopener">Repo</a>
-          </div>
-        </div>
-      </article>
-
       <article class="card reveal">
         <figure class="card__media card__media--code" aria-hidden="true">
           <pre class="mini-code"><code><span class="tk-k">class</span> <span class="tk-f">Hub</span>(BaseHTTPRequestHandler):
@@ -194,13 +166,11 @@
           <span class="badge badge--local">Local build</span>
         </figure>
         <div class="card__body">
-          <h3>Posting Dashboard · Back End Build</h3>
-          <p>A running local server that queues and publishes posts for four channels:
-            Python HTTP API, SQLite state, slot rules enforced server-side. It runs on a
-            workstation, not a public host, the code exhibits are in the Back End chapter.</p>
+          <h3>Posting Dashboard · Back-End Build</h3>
+          <p>A private content-operations dashboard: compose, approve, publish, with every action logged.</p>
           <ul class="chips"><li>Python</li><li>SQLite</li><li>REST API</li></ul>
           <div class="card__links">
-            <a href="index.html#backend">See the back end</a>
+            <a href="#backend">See the back end</a>
             <button class="linklike" data-modal="modal-dash">Details</button>
           </div>
         </div>
@@ -218,7 +188,7 @@
           <ul class="chips"><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>Python (WASM)</li></ul>
           <div class="card__links">
             <a href="https://github.com/YoseSynapse/portfolio" target="_blank" rel="noopener">Repo</a>
-            <a href="index.html#lab">Open the Lab</a>
+            <a href="#lab">Open the Lab</a>
           </div>
         </div>
       </article>
@@ -274,7 +244,7 @@
           <button class="swatch" data-accent="amber" style="--sw:#FFB020">Spark Amber</button>
         </div>
         <label class="range-wrap">Glow <input type="range" id="glowRange" min="0" max="100" value="55" /> <output id="glowOut">55%</output></label>
-        <div class="accent-demo" id="accentDemo">Aa, the quick brown fox, in the current accent.</div>
+        <div class="accent-demo" id="accentDemo">Aa — the quick brown fox, in the current accent.</div>
         <p class="lab__note">Your choice is remembered on this device (localStorage): theming
           as a feature, not a screenshot.</p>
       </article>
@@ -286,7 +256,7 @@
           <div class="acc__panel"><p>Yes. Live sites, repos and languages are counted from the work
             itself. The bookstore catalog is labeled sample data wherever it appears, including in the Data Lab.</p></div>
           <button class="acc__btn" aria-expanded="false">Why does the bookstore say “checkout not wired”?</button>
-          <div class="acc__panel"><p>Because it isn’t. It’s a front-end demonstration from coursework, the label is the difference between a demo and a deception.</p></div>
+          <div class="acc__panel"><p>Because it isn’t. It’s a front end demonstration from coursework, the label is the difference between a demo and a deception.</p></div>
           <button class="acc__btn" aria-expanded="false">Can a static page really run Python?</button>
           <div class="acc__panel"><p>Yes, CPython compiled to WebAssembly (Pyodide) executes locally in
             your browser. Try it in the Back End chapter below; no server is involved.</p></div>
@@ -311,7 +281,7 @@
 
     <div class="code-grid">
       <article class="code-card reveal">
-        <header class="code-card__head"><h3>Exhibit A · Python service</h3>
+        <header class="code-card__head"><h3>Exhibit A — Python service</h3>
           <button class="btn btn--tiny copy-btn" data-copy="codePy">Copy</button></header>
         <pre class="code"><code id="codePy"><span class="tk-k">import</span> json, sqlite3
 <span class="tk-k">from</span> http.server <span class="tk-k">import</span> BaseHTTPRequestHandler
@@ -331,11 +301,11 @@ db.row_factory = sqlite3.Row
         db.commit()
         <span class="tk-k">return</span> self.reply(<span class="tk-n">201</span>, {<span class="tk-s">"status"</span>: <span class="tk-s">"queued"</span>})</code></pre>
         <p class="code-card__note">The posting dashboard’s shape: a small Python HTTP API over
-          SQLite, with the rotation rules enforced server-side, not trusted to the client.</p>
+          SQLite, with the rotation rules enforced server side, not trusted to the client.</p>
       </article>
 
       <article class="code-card reveal">
-        <header class="code-card__head"><h3>Exhibit B · SQL</h3>
+        <header class="code-card__head"><h3>Exhibit B — SQL</h3>
           <button class="btn btn--tiny copy-btn" data-copy="codeSql">Copy</button></header>
         <pre class="code"><code id="codeSql"><span class="tk-k">SELECT</span> channel,
        <span class="tk-f">COUNT</span>(*)            <span class="tk-k">AS</span> posts,
@@ -344,7 +314,7 @@ db.row_factory = sqlite3.Row
 <span class="tk-k">WHERE</span>  scheduled_for &gt;= <span class="tk-f">date</span>(<span class="tk-s">'now'</span>, <span class="tk-s">'-14 days'</span>)
 <span class="tk-k">GROUP</span>  <span class="tk-k">BY</span> channel
 <span class="tk-k">ORDER</span>  <span class="tk-k">BY</span> live_posts <span class="tk-k">DESC</span>;</code></pre>
-        <p class="code-card__note">The two-week readout query: what actually went live, per channel, the same shape as the Friday content readouts. Parameterized queries only; user input
+        <p class="code-card__note">The two week readout query: what actually went live, per channel, the same shape as the Friday content readouts. Parameterized queries only; user input
           never touches SQL as text (that’s the injection lesson, applied).</p>
       </article>
     </div>
@@ -374,7 +344,7 @@ print(f"3-pt MA end: {ma3[-1]:.2f}")
 print(f"max drawdown:{max_dd:.2f}%")</textarea>
       <div class="lab__controls">
         <button class="btn btn--small" id="pyRun">Run Python</button>
-        <span class="pyrun__status" id="pyStatus" role="status">Interpreter not loaded yet. First run fetches it (~seconds).</span>
+        <span class="pyrun__status" id="pyStatus" role="status">Interpreter not loaded yet — first run fetches it (~seconds).</span>
       </div>
       <pre class="pyrun__out" id="pyOut" aria-live="polite"># output appears here</pre>
     </article>
@@ -396,7 +366,7 @@ print(f"max drawdown:{max_dd:.2f}%")</textarea>
       <article class="panel is-on" data-panel="web" role="tabpanel">
         <h3>Websites that work end-to-end</h3>
         <p>Landing pages, funnels and storefronts: semantic HTML5, modern CSS, real JavaScript,
-          deployed and verified live. The three sites in the proof strip are this lens.</p>
+          deployed and verified live.</p>
         <ul class="chips"><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SQL</li></ul>
       </article>
       <article class="panel" data-panel="soft" role="tabpanel">
@@ -438,6 +408,28 @@ print(f"max drawdown:{max_dd:.2f}%")</textarea>
     </ol>
   </section>
 
+  <!-- ============ PRICING / FAQ ============ -->
+  <section class="section" id="pricing">
+    <div class="section__head reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2>Pricing and common questions</h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq__item">
+        <h3>How much does a landing page cost?</h3>
+        <p><a href="#services">Simple pages start at $225. Campaign pages and funnels start at $600.</a> Optimization is a monthly service. Exact scope and price are set on the order page.</p>
+      </div>
+      <div class="faq__item">
+        <h3>Do you use page builders or templates?</h3>
+        <p>No. Every page is written by hand, so it loads fast and you own clean code.</p>
+      </div>
+      <div class="faq__item">
+        <h3>How do we work together?</h3>
+        <p>Pick the package that fits on Fiverr or Upwork. Messages, files and payment stay on that platform.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
   <section class="section section--alt" id="contact">
     <div class="section__head reveal">
@@ -445,6 +437,12 @@ print(f"max drawdown:{max_dd:.2f}%")</textarea>
       <h2>Let’s build the next one.</h2>
       <p class="section__lede">The form validates in your browser and opens your mail app with the
         message composed. No data is stored or sent anywhere else.</p>
+    </div>
+    <div class="cta-row reveal">
+      <a class="btn btn--primary" href="http://www.fiverr.com/s/VrDbbRd" target="_blank" rel="noopener">Order a landing page on Fiverr</a>
+      <a class="btn btn--ghost" href="http://www.fiverr.com/s/qb5Reky" target="_blank" rel="noopener">Order a campaign page or funnel on Fiverr</a>
+      <span class="btn btn--soon" aria-disabled="true">Hire me on Upwork · Updating soon</span>
+      <a class="btn btn--ghost" href="https://www.linkedin.com/in/jose-gomez-3a3600225" target="_blank" rel="noopener">Connect on LinkedIn</a>
     </div>
     <div class="contact-grid">
       <form class="cform reveal" id="contactForm" novalidate>
@@ -479,22 +477,16 @@ print(f"max drawdown:{max_dd:.2f}%")</textarea>
 <footer class="footer">
   <img src="assets/mark.png" alt="" class="footer__mark" width="56" height="56" />
   <p>© <span id="year">2026</span> Jose Gomez. Built by hand with HTML5, CSS,
-    JavaScript &amp; Python in the browser. No trackers, no cookies.</p>
-  <p class="footer__small">Flagship template v1, the design system these sites are built from.</p>
+    JavaScript &amp; Python in the browser.</p>
+  <p>Based in Lake Elsinore, California. Working remotely, Pacific Time.</p>
+  <p>Links on this page are counted so I know which ones get used. Emails you submit are used only to reply or send what you asked for. No ads, no data sold.</p>
+  <p class="footer__small">Flagship template v1, the design system the VRWM sites are built from.</p>
   <button class="btn btn--tiny btn--ghost" id="toTop">Back to top ↑</button>
 </footer>
 
 <!-- ============ MODALS ============ -->
-<dialog class="modal" id="modal-fw">
-  <h3>Faceless Wicks · build notes</h3>
-  <p>A brand page held to a functioning standard: the Quiet Position banner is the page’s living
-    background (candles breathe smile ↔ frown), logo and watermark are the brand’s real files,
-    and the footer carries the five real socials plus the full education only disclaimer.</p>
-  <p>Shipped 2026-10-29 · verified live at desktop and 390 px widths.</p>
-  <button class="btn btn--small modal-close">Close</button>
-</dialog>
 <dialog class="modal" id="modal-store">
-  <h3>FES Bookstore · build notes</h3>
+  <h3>FES Bookstore — build notes</h3>
   <p>Coursework storefront, finished honestly: real catalog grid, working mobile drawer,
     demo banner on the page and in the README. Checkout is deliberately not wired and the
     catalog is sample data, the label does the heavy lifting.</p>
@@ -502,15 +494,15 @@ print(f"max drawdown:{max_dd:.2f}%")</textarea>
   <button class="btn btn--small modal-close">Close</button>
 </dialog>
 <dialog class="modal" id="modal-dash">
-  <h3>Posting Dashboard · build notes</h3>
-  <p>Python + SQLite server that runs posting for four YouTube channels: slot rotation enforced
-    server-side, uploads staged private, schedule and state in one hub database. It runs on a
+  <h3>Posting Dashboard — build notes</h3>
+  <p>Python + SQLite server behind a private content-operations dashboard: compose, approve,
+    publish, with slot rules enforced server side and every action logged. It runs on a
     local workstation; Exhibits A and B in the Back End chapter are its working patterns.</p>
   <button class="btn btn--small modal-close">Close</button>
 </dialog>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

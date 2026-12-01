@@ -259,6 +259,15 @@ input[type="range"]{accent-color:var(--accent)}
   background:var(--ink-3); color:var(--text); border:1px solid var(--accent); border-radius:999px;
   padding:11px 22px; font-weight:600; box-shadow:0 14px 40px rgba(0,0,0,.5)}
 
+/* ---------- pricing / faq / cta row (2026-11-30 update) ---------- */
+.faq{display:grid; gap:20px; max-width:760px}
+.faq__item h3{margin:0 0 6px; font-size:1.08rem}
+.faq__item p{color:var(--muted); margin:0}
+.cta-row{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:30px}
+.btn--soon{background:transparent; color:var(--muted); border:1px dashed var(--line);
+  cursor:default; box-shadow:none}
+.btn--soon:hover{transform:none; text-decoration:none}
+
 /* ---------- responsive ---------- */
 @media (max-width:860px){
   .nav__links{display:none}
